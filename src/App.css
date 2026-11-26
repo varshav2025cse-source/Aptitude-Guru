@@ -1,0 +1,243 @@
+
+/* FIRST SECTION - APTITUDE GURU HEM */
+
+.hero-section {
+  position: relative;
+  min-height: 650px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 40px;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 1050px;
+  width: 100%;
+  text-align: center;
+  z-index: 1;
+}
+
+.hero-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 60px;
+  font-weight: 700;
+  color: #f52b50;
+  margin: 0 0 35px;
+}
+
+.hero-tagline {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111111;
+  line-height: 1.35;
+  margin-bottom: 50px;
+}
+
+.hero-tagline em {
+  color: #ed6684;
+}
+
+.hero-description {
+  color: #718096;
+  font-size: 20px;
+  line-height: 1.65;
+  margin: 0 auto 40px;
+  max-width: 1100px;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.primary-btn,
+.secondary-btn {
+  border: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background-color: #e9e9e9;
+  color: #111111;
+}
+
+.secondary-btn {
+  background-color: #fa2850;
+  color: #ffffff;
+}
+
+/* DECORATIVE ICONS */
+
+.floating-icon {
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  stroke-width: 2.5;
+}
+
+.trophy {
+  top: 12%;
+  left: 5%;
+  color: #ffb400;
+}
+
+.book {
+  top: 25%;
+  left: 15%;
+  color: #d34c19;
+}
+
+.hand {
+  top: 13%;
+  right: 9%;
+  color: #ed9b7c;
+}
+
+.pencil {
+  top: 25%;
+  right: 22%;
+  color: #82a6f6;
+}
+
+.branch {
+  top: 62%;
+  left: 2%;
+  color: #247e76;
+}
+
+.code {
+  top: 62%;
+  right: 2%;
+  color: #f46b45;
+}
+
+.cpu {
+  bottom: 5%;
+  left: 18%;
+  color: #9970ed;
+}
+
+.accessibility {
+  bottom: 8%;
+  right: 28%;
+  color: #c4df35;
+}
+
+
+/* SECOND SECTION - LEARNERS TODAY */
+
+.learners-section {
+  background-color: #ffffff;
+  padding: 100px 4% 50px;
+  text-align: center;
+}
+
+.learners-banner {
+  background-color: #ff2446;
+  border: 2px solid #e71939;
+  border-radius: 100px;
+  padding: 35px 25px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.learners-banner h2 {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.learners-banner p {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 500;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.courses-content {
+  margin-top: 65px;
+}
+
+.courses-content h1 {
+  font-size: 46px;
+  font-weight: 700;
+  color: #080808;
+  margin-bottom: 25px;
+}
+
+.courses-content p {
+  color: #718096;
+  font-size: 18px;
+  font-weight: 500;
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+  .hero-section {
+    min-height: auto;
+    padding: 60px 20px;
+  }
+
+  .hero-title {
+    font-size: 38px;
+  }
+
+  .hero-tagline {
+    font-size: 21px;
+    margin-bottom: 30px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .floating-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .learners-section {
+    padding: 60px 20px;
+  }
+
+  .learners-banner {
+    border-radius: 35px;
+    padding: 25px 15px;
+  }
+
+  .learners-banner h2 {
+    font-size: 23px;
+  }
+
+  .learners-banner p {
+    font-size: 15px;
+  }
+
+  .courses-content h1 {
+    font-size: 34px;
+  }
+
+  .courses-content p {
+    font-size: 16px;
+  }
+}
